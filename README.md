@@ -6,6 +6,8 @@
 > ```bash
 > npx skills@latest add https://github.com/gethtitan/mattpocockskills/tree/self-use -g
 > ```
+>
+> 卸载旧版（Windows）：双击 `scripts/uninstall-skills.bat`（会先列出待删除清单并等待确认，仅卸载本仓库对应的技能，不影响其他技能）；如需干净重装，先卸载再执行上方安装命令。
 
 <p>
   <a href="https://www.aihero.dev/s/skills-newsletter">
