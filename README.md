@@ -1,3 +1,12 @@
+> **自用分支 (`self-use`)**
+> 1. 修改了 `grilling` 问答格式
+> 2. 在 `skills/extend` 文件夹增加了固定槽位工作树技能 `setup-worktree-pool`、可玩灰盒技能 `playable-graybox`
+>
+> 全局安装：
+> ```bash
+> npx skills@latest add https://github.com/gethtitan/mattpocockskills/tree/self-use -g
+> ```
+
 <p>
   <a href="https://www.aihero.dev/s/skills-newsletter">
     <picture>

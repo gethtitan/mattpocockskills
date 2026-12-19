@@ -1,0 +1,5 @@
+interface:
+  display_name: "Setup Worktree Pool"
+  short_description: "Configure fixed Git worktree slots and multi-agent playbook"
+policy:
+  allow_implicit_invocation: false

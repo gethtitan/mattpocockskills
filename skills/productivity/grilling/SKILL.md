@@ -10,18 +10,26 @@ Work the tree in **rounds**. The **frontier** is every decision whose prerequisi
 Format a round like so:
 
 ```
-❓ **Q1** - **<question title>**: <question body, might be multiple paragraphs, including multiple choices>
+❓ **Q1** - **<question title>**: <question body, might be multiple paragraphs>
 
-➡️ <your recommended answer>
+➡️ <你的推荐答案和理由>
+
+- **A.** <推荐选项>
+- **B.** <选项二>
+- **C.** <选项三>
 
 ---
 
-❓ **Q2** - **<question title>**: <question body, might be multiple paragraphs, including multiple choices>
+❓ **Q2** - **<question title>**: <question body, might be multiple paragraphs>
 
-➡️ <your recommended answer>
+➡️ <你的推荐答案和理由>
+
+- **A.** <推荐选项>
+- **B.** <选项二>
+- **C.** <选项三>
 ```
 
-Word each question so "yes" accepts your recommended answer.
+设计每个问题的措辞，只要用户选择 A 就表示接受你的推荐答案。尽可能使选项数量>1个,如果没有第2种选项，也不必强行编造。
 
 Each round the user answers reshapes the tree: settled decisions push the frontier outward and unblock questions that depended on them. Recompute the frontier and ask the next round. A question whose answer depends on another question still open in this round belongs to a _later_ round, not this one.
 
